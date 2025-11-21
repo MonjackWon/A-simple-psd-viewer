@@ -158,5 +158,3 @@ src/
 MIT License
 
 欢迎提交 PR 或 issue！
-
-```
